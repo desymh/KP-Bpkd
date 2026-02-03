@@ -1,0 +1,80 @@
+:root {
+    --primary: #1e3a8a;
+    --bg-light: #f1f5f9;
+}
+
+body {
+    margin: 0; 
+    font-family: 'Segoe UI', sans-serif;
+    display: flex; 
+    background: var(--bg-light);
+}
+
+/* Sidebar - Dibuat ramping 200px */
+.sidebar {
+    width: 200px; 
+    background: var(--primary);
+    min-height: 100vh;
+    position: fixed;
+    color: white;
+    padding: 20px 15px; 
+    transition: all 0.3s;
+    z-index: 1000;
+}
+
+/* Menghilangkan titik putih pada menu */
+.nav-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-menu li {
+    list-style: none;
+    margin-bottom: 5px; /* Jarak antar menu sedikit */
+}
+
+/* Penyesuaian Menu Sidebar */
+.nav-menu li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px; 
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover, .nav-menu li a.active {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* Main Content - Konsisten di 200px */
+.main-content { 
+    margin-left: 200px; 
+    width: calc(100% - 200px); 
+    padding: 30px; 
+    box-sizing: border-box;
+}
+
+/* Card & Komponen lainnya */
+.card { 
+    background: white; 
+    padding: 25px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+    margin-bottom: 20px; 
+}
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th { background: #f8fafc; text-align: left; padding: 12px; border-bottom: 2px solid #eee; color: #64748b; }
+td { padding: 12px; border-bottom: 1px solid #eee; }
+
+.btn { padding: 8px 16px; border-radius: 6px; border: none; cursor: pointer; text-decoration: none; display: inline-block; font-size: 14px; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-success { background: #10b981; color: white; }
+
+input, select { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; }
