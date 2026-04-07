@@ -1,5 +1,10 @@
 {
     "require": {
         "phpoffice/phpspreadsheet": "^5.4"
+    },
+    "config": {
+        "platform": {
+            "ext-gd": "2.0"
+        }
     }
 }
